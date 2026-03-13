@@ -1,0 +1,4 @@
+PRS_kingdom_of_prussia = {
+	color = rgb { 205 205 205 }
+	color_ui = rgb { 245 245 245 }
+}

@@ -1,0 +1,158 @@
+﻿capital = 763
+
+load_focus_tree = PRS_focus_tree
+
+set_stability = 0.60
+set_war_support = 0.50
+set_research_slots = 3
+oob = "PRS_1936"
+add_ideas = PRS_administrative_disarray
+add_ideas = PRS_shattered_industrial_base
+add_ideas = PRS_discredited_general_staff
+add_ideas = PRS_outdated_academic_institutions
+
+# PRUSSIA = highly professional army state
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	early_fighter = 1
+	fighter1 = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	early_transport_plane = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_cruiser = 1
+	basic_ship_hull_cruiser = 1
+	early_ship_hull_heavy = 1
+	basic_ship_hull_heavy = 1
+	panzerschiffe = 1
+	pre_dreadnoughts = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	mtg_transport = 1
+	basic_torpedo = 1
+	improved_ship_torpedo_launcher = 1
+	basic_battery = 1
+	basic_light_battery = 1
+	basic_heavy_battery = 1
+	basic_depth_charges = 1
+	sonar = 1
+	basic_cruiser_armor_scheme = 1
+	armored_car1 = 1
+}
+
+# Leadership
+recruit_character = PRS_august_wilhelm
+recruit_character = PRS_conservative_minister
+recruit_character = PRS_reactionary_aristocrat
+recruit_character = PRS_junker_industrialist
+recruit_character = PRS_heinrich_von_plessen
+recruit_character = PRS_friedrich_zu_dohna
+recruit_character = PRS_hugo_von_puttkamer
+recruit_character = PRS_otto_von_der_goltz
+recruit_character = PRS_kurt_von_below
+recruit_character = PRS_alfred_von_waldersee
+recruit_character = PRS_wolfgang_von_braun
+recruit_character = PRS_leopold_von_roeder
+recruit_character = PRS_georg_von_radowitz
+recruit_character = PRS_curt_von_winterfeldt
+recruit_character = PRS_felix_von_manteuffel
+recruit_character = PRS_adalbert_von_reventlow
+recruit_character = PRS_hubertus_von_der_marwitz
+recruit_character = PRS_joachim_von_stein
+recruit_character = PRS_eberhard_von_arnsdorf
+recruit_character = PRS_gunther_von_bonin
+recruit_character = PRS_werner_von_unruh
+recruit_character = PRS_ulrich_von_tirpitz
+recruit_character = PRS_old_guard_general
+recruit_character = PRS_guard_commander
+recruit_character = PRS_naval_aristocrat
+recruit_character = PRS_friedrich_werner_von_arnim
+recruit_character = PRS_karl_heinz_von_tettau
+recruit_character = PRS_hans_georg_kleist
+recruit_character = PRS_wilhelm_dietrich
+recruit_character = PRS_otto_von_bredow
+recruit_character = PRS_erich_von_rehnskiold
+recruit_character = PRS_maximilian_hartung
+recruit_character = PRS_ludwig_falkenhayn
+recruit_character = PRS_albrecht_von_ramin
+recruit_character = PRS_bernhard_schulenburg
+recruit_character = PRS_konrad_stolberg
+recruit_character = PRS_heinrich_vorbeck
+
+# Officer corps
+recruit_character = ALG_ar
+recruit_character = ALG_mt
+recruit_character = ALG_stc
+recruit_character = ALG_awt
+recruit_character = ALG_ncs
+
+set_convoys = 25
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1932.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 20
+	communism = 5
+	democratic = 15
+	neutrality = 60
+}
+
+# ⭐ Prussian doctrine
+set_grand_doctrine = grand_battleplan
+
+# =========================
+# GROWTH BY 1939
+# =========================
+
+1939.1.1 = {
+
+	add_political_power = 200
+	add_command_power = 40
+
+	complete_national_focus = army_effort
+	complete_national_focus = equipment_effort
+	complete_national_focus = motorization_effort
+	complete_national_focus = industrial_effort
+	complete_national_focus = construction_effort
+	complete_national_focus = production_effort
+
+	set_technology = {
+		tech_support = 1
+		improved_machine_tools = 1
+		construction2 = 1
+		mechanical_computing = 1
+		dispersed_industry = 1
+		artillery2 = 1
+	}
+
+	set_popularities = {
+		fascism = 25
+		communism = 5
+		democratic = 20
+		neutrality = 50
+	}
+}

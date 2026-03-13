@@ -1,0 +1,79 @@
+﻿l_english:
+
+ Industry:0 "Industrial Development"
+ Industry_desc:0 "The economic backbone of Prussia must be restored before greater ambitions can be pursued."
+
+ PRS_rebuild_the_prussian_economy:0 "Rebuild the Prussian Economy"
+ PRS_rebuild_the_prussian_economy_desc:0 "Years of upheaval have left Prussia economically diminished. Recovery must begin at once."
+
+ PRS_modernize_the_rail_network:0 "Modernize the Rail Network"
+ PRS_modernize_the_rail_network_desc:0 "Efficient transport is essential for industry, trade, and war."
+
+ PRS_state_arsenals:0 "State Arsenals"
+ PRS_state_arsenals_desc:0 "The crown must once more direct the production of arms."
+
+ PRS_merchant_marine:0 "Merchant Marine"
+ PRS_merchant_marine_desc:0 "Trade across the Baltic will support industrial recovery."
+
+ PRS_technical_universities:0 "Technical Universities"
+ PRS_technical_universities_desc:0 "Prussia's old reputation for disciplined scholarship must be restored."
+
+ PRS_expand_heavy_industry:0 "Expand Heavy Industry"
+ PRS_expand_heavy_industry_desc:0 "Steel, coal, and machinery will form the base of our revival."
+
+ PRS_baltic_trade_routes:0 "Baltic Trade Routes"
+ PRS_baltic_trade_routes_desc:0 "The Baltic Sea must once again become a Prussian economic lifeline."
+
+ PRS_general_staff_research_bureau:0 "General Staff Research Bureau"
+ PRS_general_staff_research_bureau_desc:0 "Military science and industrial science must advance together."
+
+ PRS_early_research_program:0 "Early Research Program"
+ PRS_early_research_program_desc:0 "Focused investment into science will secure Prussia's future."
+
+ PRS_industrial_planning_office:0 "Industrial Planning Office"
+ PRS_industrial_planning_office_desc:0 "A central office will coordinate the kingdom's long-term development."
+
+ PRS_civilian_expansion:0 "Civilian Expansion"
+ PRS_civilian_expansion_desc:0 "A durable industrial base requires more than weapons alone."
+
+ PRS_military_expansion:0 "Military Expansion"
+ PRS_military_expansion_desc:0 "Factories must be prepared to support the army in future conflicts."
+
+ PRS_late_research_program:0 "Late Research Program"
+ PRS_late_research_program_desc:0 "The foundations have been laid. Now we can fully invest in advanced research."
+
+ PRS_arm_the_realm:0 "Arm the Realm"
+ PRS_arm_the_realm_desc:0 "A modern Prussian state must be ready to defend itself."
+
+ PRS_rally_behind_august_wilhelm:0 "Rally Behind August Wilhelm"
+ PRS_rally_behind_august_wilhelm_desc:0 "The surest way to preserve the monarchy is to close ranks behind August Wilhelm and reassert his uncontested authority over the kingdom."
+ PRS_rally_behind_august_wilhelm_tt:0 "Triggers an event that strengthens August Wilhelm's position and improves the royal house crisis spirit by §G+5.0% Stability§!."
+
+ PRS_the_dynastic_schism:0 "The Dynastic Schism"
+ PRS_the_dynastic_schism_desc:0 "If the royal house cannot resolve its internal claims, Prussia may be dragged into a struggle not merely over policy, but over the crown itself."
+ PRS_the_dynastic_schism_tt:0 "Triggers the dynastic schism crisis, unlocks special decisions for §Y180 days§!, and starts a civil war when the deadline expires."
+ PRS_non_aligned_event_tt:0 "Triggers the royal house unrest event, adding a national spirit that starts at §R-10.0% Stability§! and improves by §G+0.5%§! each month up to §G+15.0% Stability§!."
+
+ PRS_economic_reconstruction:0 "Economic Reconstruction"
+ PRS_economic_reconstruction_desc:0 "The Prussian economy is being carefully rebuilt through disciplined state intervention and efficient administration."
+
+ PRS_prussian_heavy_industry:0 "Prussian Heavy Industry"
+ PRS_prussian_heavy_industry_desc:0 "Steel, machinery, and armaments once again form the industrial backbone of the state."
+
+ PRS_technical_universities_spirit:0 "Technical Universities"
+ PRS_technical_universities_spirit_desc:0 "Prussia's technical schools and academies provide the scientific expertise needed for modern war and industry."
+
+ PRS_industrial_planning_board:0 "Industrial Planning Board"
+ PRS_industrial_planning_board_desc:0 "A centralized planning board coordinates industrial output, construction, and long-term development."
+
+ PRS_administrative_disarray:0 "Administrative Disarray"
+ PRS_administrative_disarray_desc:0 "The Prussian state is plagued by overlapping authorities, weak coordination, and constant bureaucratic obstruction."
+
+ PRS_shattered_industrial_base:0 "Shattered Industrial Base"
+ PRS_shattered_industrial_base_desc:0 "Years of decline and dislocation have left Prussia's factories underdeveloped, inefficient, and unable to meet national demands."
+
+ PRS_discredited_general_staff:0 "Discredited General Staff"
+ PRS_discredited_general_staff_desc:0 "Once feared across Europe, the General Staff has lost much of its prestige and operational cohesion."
+
+ PRS_outdated_academic_institutions:0 "Outdated Academic Institutions"
+ PRS_outdated_academic_institutions_desc:0 "Prussia's universities and technical schools have failed to keep pace with modern scientific and industrial developments."

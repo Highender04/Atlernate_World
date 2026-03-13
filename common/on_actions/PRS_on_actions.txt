@@ -1,0 +1,59 @@
+on_actions = {
+	on_monthly_PRS = {
+		effect = {
+			PRS = {
+				if = {
+					limit = {
+						has_country_flag = PRS_royal_house_unrest_active
+						check_variable = {
+							PRS_royal_house_unrest_stability < 0.15
+						}
+					}
+					add_to_variable = {
+						PRS_royal_house_unrest_stability = 0.005
+					}
+					if = {
+						limit = {
+							check_variable = {
+								PRS_royal_house_unrest_stability > 0.15
+							}
+						}
+						set_variable = {
+							PRS_royal_house_unrest_stability = 0.15
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = PRS_royal_house_unrest_active
+						NOT = { has_country_flag = PRS_royal_house_unrest_neutralized }
+						check_variable = {
+							PRS_royal_house_unrest_stability >= 0
+						}
+					}
+					country_event = { id = PRS.2 }
+				}
+				if = {
+					limit = {
+						has_country_flag = PRS_royal_house_unrest_active
+						NOT = { has_country_flag = PRS_royal_house_unrest_recovering }
+						check_variable = {
+							PRS_royal_house_unrest_stability >= 0.05
+						}
+					}
+					country_event = { id = PRS.3 }
+				}
+				if = {
+					limit = {
+						has_country_flag = PRS_royal_house_unrest_active
+						NOT = { has_country_flag = PRS_royal_house_unrest_resolved }
+						check_variable = {
+							PRS_royal_house_unrest_stability >= 0.15
+						}
+					}
+					country_event = { id = PRS.4 }
+				}
+			}
+		}
+	}
+}

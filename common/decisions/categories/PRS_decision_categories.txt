@@ -1,0 +1,11 @@
+PRS_dynastic_crisis = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 35
+	visible_when_empty = no
+	allowed = {
+		original_tag = PRS
+	}
+	visible = {
+		has_country_flag = PRS_dynastic_crisis_active
+	}
+}

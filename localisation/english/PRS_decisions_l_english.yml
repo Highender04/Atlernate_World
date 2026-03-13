@@ -1,0 +1,21 @@
+﻿l_english:
+ PRS_dynastic_crisis:0 "Dynastic Crisis"
+ PRS_dynastic_crisis_desc:0 "The royal house is splitting into rival camps. The court has not yet collapsed into open war, but the kingdom has only a short window in which to prepare for the coming dynastic showdown."
+ PRS_dynastic_breaking_point:0 "Dynastic Breaking Point"
+ PRS_dynastic_breaking_point_desc:0 "The realm is sliding toward civil war. This mission counts down the final 180 days before the kingdom breaks apart and the dynastic civil war begins."
+ PRS_dynastic_breaking_point_tt:0 "Starts the dynastic civil war after the countdown expires. If Secure the Guard was completed, 2 loyalist divisions will join our side. Otherwise, 2 divisions defect to the pretender."
+ PRS_secure_the_guard:0 "Secure the Guard"
+ PRS_secure_the_guard_desc:0 "The loyalty of the elite guard regiments must be guaranteed before the kingdom breaks apart. If secured, two extra loyalist divisions will join our side when the civil war begins. If neglected, two regiments will defect to the pretender."
+ PRS_prepare_hidden_arsenals:0 "Prepare Hidden Arsenals"
+ PRS_prepare_hidden_arsenals_desc:0 "Weapons, ammunition, and reserve depots should be quietly dispersed to trusted officers before the fighting begins. If prepared, these stockpiles will arm our side when the civil war starts. If neglected, the pretenders will seize them instead."
+ PRS_rally_the_provinces:0 "Rally the Provinces"
+ PRS_rally_the_provinces_desc:0 "Provincial notables, local administrators, and conservative networks must be mobilized before the dynastic conflict becomes open war. Their cooperation will expand logistics in Ermland with a new railway link and supply hub."
+ PRS_guard_loyalty_preparedness:0 "Guard Loyalty Preparedness"
+ PRS_guard_loyalty_preparedness_desc:0 "Key guard formations were bound early to the loyalist cause and enter the coming struggle with greater cohesion."
+ PRS_hidden_arsenals_network:0 "Hidden Arsenals Network"
+ PRS_hidden_arsenals_network_desc:0 "Secret stockpiles and prepared depots ensure that loyalist forces can arm and sustain themselves when the kingdom fractures."
+ PRS_provincial_support_committees:0 "Provincial Support Committees"
+ PRS_provincial_support_committees_desc:0 "A network of provincial supporters has been organized to maintain morale, legitimacy, and local cooperation in the face of civil conflict."
+
+
+

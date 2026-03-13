@@ -1,0 +1,681 @@
+focus_tree = {
+	id = PRS_focus_tree
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PRS
+		}
+	}
+
+	default = no
+
+	continuous_focus_position = { x = 50 y = 1400 }
+
+######################### Industry #########################################
+
+	focus = {
+	id = Industry
+	icon = GFX_goal_generic_construct_civ_factory
+	x = 3
+	y = 1
+	cost = 10
+
+	available = { }
+
+	completion_reward = {
+		add_political_power = 25
+
+		763 = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+
+	focus = {
+		id = PRS_rebuild_the_prussian_economy
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 3
+		y = 2
+		cost = 10
+
+		prerequisite = {
+			focus = Industry
+		}
+
+		available = { }
+
+		completion_reward = {
+			remove_ideas = PRS_shattered_industrial_base
+			add_ideas = PRS_economic_reconstruction
+			add_stability = 0.03
+			763 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = PRS_modernize_the_rail_network
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 3
+		y = 3
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_rebuild_the_prussian_economy
+		}
+
+		available = { }
+
+		completion_reward = {
+			763 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.02
+			add_political_power = 25
+		}
+
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	focus = {
+		id = PRS_state_arsenals
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 1
+		y = 4
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_modernize_the_rail_network
+		}
+
+		available = { }
+
+		completion_reward = {
+			763 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_army_experience = 5
+		}
+
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	focus = {
+		id = PRS_merchant_marine
+		icon = GFX_goal_generic_construct_dockyard
+		x = 3
+		y = 4
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_modernize_the_rail_network
+		}
+
+		available = { }
+
+		completion_reward = {
+			763 = {
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 25
+		}
+
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+		focus = {
+		id = PRS_technical_universities
+		icon = GFX_goal_generic_scientific_exchange
+		x = 5
+		y = 4
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_modernize_the_rail_network
+		}
+
+		available = { }
+
+		completion_reward = {
+			remove_ideas = PRS_outdated_academic_institutions
+			add_political_power = 50
+			add_stability = 0.02
+			add_ideas = PRS_technical_universities_spirit
+		}
+
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+
+	focus = {
+		id = PRS_expand_heavy_industry
+		icon = GFX_goal_generic_production
+		x = 1
+		y = 5
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_state_arsenals
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_ideas = PRS_prussian_heavy_industry
+			763 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 25
+		}
+
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+
+	focus = {
+		id = PRS_baltic_trade_routes
+		icon = GFX_goal_generic_navy_buildup
+		x = 3
+		y = 5
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_merchant_marine
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	focus = {
+		id = PRS_general_staff_research_bureau
+		icon = GFX_goal_generic_army_artillery2
+		x = 5
+		y = 5
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_technical_universities
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_army_experience = 10
+			add_tech_bonus = {
+				name = PRS_artillery_bonus
+				bonus = 0.5
+				uses = 1
+				category = artillery
+			}
+		}
+
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	focus = {
+		id = PRS_early_research_program
+		icon = GFX_goal_generic_scientific_exchange
+		x = 3
+		y = 6
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_expand_heavy_industry
+			focus = PRS_baltic_trade_routes
+			focus = PRS_general_staff_research_bureau
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 50
+		}
+
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	focus = {
+		id = PRS_industrial_planning_office
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 3
+		y = 7
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_early_research_program
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+			add_ideas = PRS_industrial_planning_board
+		}
+
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+
+	focus = {
+		id = PRS_civilian_expansion
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 2
+		y = 8
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_industrial_planning_office
+		}
+
+		available = { }
+
+		completion_reward = {
+			763 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	focus = {
+		id = PRS_military_expansion
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 4
+		y = 8
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_industrial_planning_office
+		}
+
+		available = { }
+
+		completion_reward = {
+			763 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_war_support = 0.02
+		}
+
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	focus = {
+		id = PRS_late_research_program
+		icon = GFX_goal_generic_scientific_exchange
+		x = 2
+		y = 9
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_civilian_expansion
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 75
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = PRS_arm_the_realm
+		icon = GFX_goal_generic_production
+		x = 4
+		y = 9
+		cost = 10
+
+		prerequisite = {
+			focus = PRS_military_expansion
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_war_support = 0.03
+			add_army_experience = 10
+		}
+
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+#########################Non Aligned#########################################
+
+	focus = {
+		id = Non_aligned
+		icon = GFX_goal_generic_major_war
+		x = 9
+		y = 1
+		cost = 10
+		
+		mutually_exclusive = {
+			focus = Facist
+			focus = Communist
+			focus = Democratic
+		}
+		available = {
+			
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PRS_non_aligned_event_tt
+			hidden_effect = {
+				country_event = { id = PRS.1 days = 1 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = PRS_rally_behind_august_wilhelm
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 2
+		cost = 10
+
+		prerequisite = {
+			focus = Non_aligned
+		}
+
+		mutually_exclusive = {
+			focus = PRS_the_dynastic_schism
+		}
+
+		available = { }
+
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			custom_effect_tooltip = PRS_rally_behind_august_wilhelm_tt
+			hidden_effect = {
+				country_event = { id = PRS.10 days = 1 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	focus = {
+		id = PRS_the_dynastic_schism
+		icon = GFX_goal_generic_major_war
+		x = 10
+		y = 2
+		cost = 10
+
+		prerequisite = {
+			focus = Non_aligned
+		}
+
+		mutually_exclusive = {
+			focus = PRS_rally_behind_august_wilhelm
+		}
+
+		available = { }
+
+		completion_reward = {
+			custom_effect_tooltip = PRS_the_dynastic_schism_tt
+			hidden_effect = {
+				country_event = { id = PRS.11 days = 1 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+	
+#########################Facist#########################################
+
+	focus = {
+		id = Facist
+		icon = GFX_goal_generic_major_war
+		x = 14
+		y = 1
+		cost = 10
+		
+		mutually_exclusive = {
+			focus = Non_aligned
+			focus = Democratic
+			focus = Communist
+		}
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+#########################communist#########################################
+
+focus = {
+		id = Communist
+		icon = GFX_goal_generic_major_war
+		x = 20
+		y = 1
+		cost = 10
+		
+		mutually_exclusive = {
+			focus = Democratic
+			focus = Non_aligned
+			focus = Facist
+		}
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+#########################Democratic#########################################
+
+focus = {
+		id = Democratic
+		icon = GFX_goal_generic_major_war
+		x = 25
+		y = 1
+		cost = 10
+		
+		mutually_exclusive = {
+			focus = Facist
+			focus = Non_aligned
+			focus = Communist
+		}
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+#########################Expantion#########################################
+
+focus = {
+		id = Expantion
+		icon = GFX_goal_generic_major_war
+		x = 30
+		y = 1
+		cost = 10
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+#########################Army#########################################
+
+focus = {
+		id = Army
+		icon = GFX_goal_generic_major_war
+		x = 35
+		y = 1
+		cost = 10
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+#########################Navy#########################################
+
+focus = {
+		id = Navy
+		icon = GFX_goal_generic_major_war
+		x = 40
+		y = 1
+		cost = 10
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+#########################Air#########################################
+
+focus = {
+		id = Air
+		icon = GFX_goal_generic_major_war
+		x = 45
+		y = 1
+		cost = 10
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+
+}

@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_Portrait_Imperial_Prussia_August_Wilhelm_of_Prussia"
+		texturefile = "gfx/leaders/PRS/August_Wilhelm_of_Prussia.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_Imperial_Prussia_Prince_Oskar_of_Prussia"
+		texturefile = "images for ai/Oskar_Karl_Profile.webp"
+	}
+}

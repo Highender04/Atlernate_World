@@ -1,0 +1,130 @@
+ideas = {
+	country = {
+
+		PRS_economic_reconstruction = {
+			icon = GFX_goal_generic_construct_civ_factory
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		PRS_prussian_heavy_industry = {
+			icon = GFX_goal_generic_production
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				production_speed_arms_factory_factor = 0.05
+				production_speed_industrial_complex_factor = 0.05
+				industrial_capacity_factory = 0.03
+			}
+		}
+
+		PRS_technical_universities_spirit = {
+			icon = GFX_goal_generic_scientific_exchange
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				research_speed_factor = 0.03
+				industry_research_speed_factor = 0.05
+			}
+		}
+
+		PRS_industrial_planning_board = {
+			icon = GFX_goal_generic_intelligence_exchange
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+
+		PRS_administrative_disarray = {
+			icon = GFX_idea_generic_political_advisor_europe_1
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				stability_factor = -0.08
+				political_power_gain = -0.10
+			}
+		}
+
+		PRS_shattered_industrial_base = {
+			icon = GFX_idea_generic_political_advisor_europe_3
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_industrial_complex_factor = -0.08
+				production_speed_arms_factory_factor = -0.08
+			}
+		}
+
+		PRS_discredited_general_staff = {
+			icon = GFX_idea_generic_political_advisor_europe_2
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				army_experience_gain_factor = -0.10
+				army_org_factor = -0.05
+				division_recovery_rate_factor = -0.05
+			}
+		}
+
+		PRS_outdated_academic_institutions = {
+			icon = GFX_idea_generic_political_advisor_europe_1
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				research_speed_factor = -0.04
+				industry_research_speed_factor = -0.05
+			}
+		}
+
+		PRS_guard_loyalty_preparedness = {
+			icon = GFX_idea_generic_army_europe_1
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				army_org_factor = 0.05
+				division_attack_factor = 0.03
+			}
+		}
+
+		PRS_hidden_arsenals_network = {
+			icon = GFX_idea_generic_army_europe_4
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				supply_consumption_factor = -0.05
+			}
+		}
+
+		PRS_provincial_support_committees = {
+			icon = GFX_idea_generic_political_advisor_europe_3
+			allowed = {
+				original_tag = PRS
+			}
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+
+	}
+}

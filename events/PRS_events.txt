@@ -1,0 +1,222 @@
+add_namespace = PRS
+
+country_event = {
+	id = PRS.1
+	title = PRS.1.t
+	desc = PRS.1.d
+	picture = GFX_report_event_generic_strike
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.1.a
+		set_country_flag = PRS_royal_house_unrest_active
+		set_variable = {
+			PRS_royal_house_unrest_stability = -0.10
+		}
+		add_dynamic_modifier = {
+			modifier = PRS_royal_house_unrest
+		}
+	}
+}
+
+country_event = {
+	id = PRS.2
+	title = PRS.2.t
+	desc = PRS.2.d
+	picture = GFX_report_event_generic_support
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.2.a
+		set_country_flag = PRS_royal_house_unrest_neutralized
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = PRS.3
+	title = PRS.3.t
+	desc = PRS.3.d
+	picture = GFX_report_event_generic_propaganda
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.3.a
+		set_country_flag = PRS_royal_house_unrest_recovering
+		add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = PRS.4
+	title = PRS.4.t
+	desc = PRS.4.d
+	picture = GFX_report_event_generic_political_reform
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.4.a
+		set_country_flag = PRS_royal_house_unrest_resolved
+		clr_country_flag = PRS_royal_house_unrest_active
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = PRS.10
+	title = PRS.10.t
+	desc = PRS.10.d
+	picture = GFX_report_event_generic_political_reform
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.10.a
+		if = {
+			limit = {
+				has_country_flag = PRS_royal_house_unrest_active
+			}
+			add_to_variable = {
+				PRS_royal_house_unrest_stability = 0.05
+			}
+			if = {
+				limit = {
+					check_variable = {
+						PRS_royal_house_unrest_stability > 0.15
+					}
+				}
+				set_variable = {
+					PRS_royal_house_unrest_stability = 0.15
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = PRS.11
+	title = PRS.11.t
+	desc = PRS.11.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.11.a
+		set_country_flag = PRS_dynastic_crisis_active
+		add_stability = -0.05
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = PRS.12
+	title = PRS.12.t
+	desc = PRS.12.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRS.12.a
+		set_country_flag = PRS_dynastic_civil_war_begun
+		clr_country_flag = PRS_dynastic_crisis_active
+		if = {
+			limit = { has_country_flag = PRS_secured_the_guard }
+			add_ideas = PRS_guard_loyalty_preparedness
+		}
+		if = {
+			limit = { has_country_flag = PRS_prepared_hidden_arsenals }
+			add_ideas = PRS_hidden_arsenals_network
+		}
+		if = {
+			limit = { has_country_flag = PRS_rallied_the_provinces }
+			add_ideas = PRS_provincial_support_committees
+		}
+		start_civil_war = {
+			ideology = neutrality
+			size = 0.50
+			capital = 5
+			states = { 5 }
+		}
+		set_capital = { state = 763 }
+		random_other_country = {
+			limit = {
+				original_tag = PRS
+				NOT = { tag = ROOT }
+				has_government = neutrality
+			}
+			save_event_target_as = PRS_dynastic_rebels
+		}
+		event_target:PRS_dynastic_rebels = {
+			set_capital = { state = 5 }
+			set_cosmetic_tag = PRS_kingdom_of_prussia
+			kill_country_leader = yes
+			create_country_leader = {
+				name = "Prince Oskar of Prussia"
+				desc = "A rival branch of the House of Hohenzollern has rallied conservatives, officers, and provincial notables in Ermland behind Prince Oskar."
+				picture = GFX_Portrait_Imperial_Prussia_Prince_Oskar_of_Prussia
+				expire = "1965.1.1"
+				ideology = despotism
+				traits = {
+					political_drifter
+				}
+			}
+		}
+		if = {
+			limit = { has_country_flag = PRS_prepared_hidden_arsenals }
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 1200
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 120
+			}
+		}
+		if = {
+			limit = { NOT = { has_country_flag = PRS_prepared_hidden_arsenals } }
+			event_target:PRS_dynastic_rebels = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 1200
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 120
+				}
+			}
+		}
+		if = {
+			limit = { has_country_flag = PRS_secured_the_guard }
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Guard Loyalty Regiment\" division_template = \"Preußische Infanterie\" start_experience_factor = 0.25 start_equipment_factor = 1.0"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"Guard Loyalty Regiment\" division_template = \"Preußische Infanterie\" start_experience_factor = 0.25 start_equipment_factor = 1.0"
+					owner = ROOT
+				}
+			}
+		}
+		else = {
+			event_target:PRS_dynastic_rebels = {
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Defected Line Regiment\" division_template = \"Preußische Infanterie\" start_experience_factor = 0.20 start_equipment_factor = 0.9"
+						owner = PREV
+					}
+					create_unit = {
+						division = "name = \"Defected Line Regiment\" division_template = \"Preußische Infanterie\" start_experience_factor = 0.20 start_equipment_factor = 0.9"
+						owner = PREV
+					}
+				}
+			}
+		}
+	}
+}

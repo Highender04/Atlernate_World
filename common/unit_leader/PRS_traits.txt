@@ -1,0 +1,36 @@
+leader_traits = {
+
+	PRS_methodical_planner = {
+		type = land
+		trait_type = personality_trait
+
+		planning_skill = 1
+		logistics_skill = 1
+
+		modifier = {
+			planning_speed = 0.10
+			out_of_supply_factor = -0.10
+		}
+
+		new_commander_weight = {
+			factor = 0
+		}
+	}
+
+	PRS_guard_tradition = {
+		type = land
+		trait_type = personality_trait
+
+		attack_skill = 1
+		defense_skill = 1
+
+		modifier = {
+			max_dig_in = 1
+			org_loss_at_low_org_factor = -0.05
+		}
+
+		new_commander_weight = {
+			factor = 0
+		}
+	}
+}

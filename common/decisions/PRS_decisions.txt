@@ -1,0 +1,102 @@
+PRS_dynastic_crisis = {
+	PRS_dynastic_breaking_point = {
+		icon = GFX_idea_generic_political_advisor_europe_2
+		is_good = no
+		available = {
+			hidden_trigger = { always = no }
+		}
+		days_mission_timeout = 180
+		cancel_trigger = {
+			NOT = { has_country_flag = PRS_dynastic_crisis_active }
+		}
+		timeout_effect = {
+			custom_effect_tooltip = PRS_dynastic_breaking_point_tt
+			hidden_effect = {
+				country_event = { id = PRS.12 }
+			}
+		}
+		activation = {
+			has_country_flag = PRS_dynastic_crisis_active
+			NOT = { has_country_flag = PRS_dynastic_civil_war_begun }
+		}
+		visible = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		fire_only_once = yes
+	}
+
+	PRS_secure_the_guard = {
+		icon = GFX_idea_generic_army_europe_1
+		cost = 35
+		allowed = {
+			has_country_flag = PRS_dynastic_crisis_active
+			NOT = { has_country_flag = PRS_secured_the_guard }
+			NOT = { has_country_flag = PRS_dynastic_civil_war_begun }
+		}
+		available = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		visible = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		fire_only_once = yes
+		complete_effect = {
+			set_country_flag = PRS_secured_the_guard
+			add_army_experience = 10
+			add_political_power = -10
+		}
+	}
+
+	PRS_prepare_hidden_arsenals = {
+		icon = GFX_idea_generic_army_europe_4
+		cost = 35
+		allowed = {
+			has_country_flag = PRS_dynastic_crisis_active
+			NOT = { has_country_flag = PRS_prepared_hidden_arsenals }
+			NOT = { has_country_flag = PRS_dynastic_civil_war_begun }
+		}
+		available = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		visible = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		fire_only_once = yes
+		complete_effect = {
+			set_country_flag = PRS_prepared_hidden_arsenals
+		}
+	}
+
+	PRS_rally_the_provinces = {
+		icon = GFX_idea_generic_political_advisor_europe_3
+		cost = 35
+		allowed = {
+			has_country_flag = PRS_dynastic_crisis_active
+			NOT = { has_country_flag = PRS_rallied_the_provinces }
+			NOT = { has_country_flag = PRS_dynastic_civil_war_begun }
+		}
+		available = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		visible = {
+			has_country_flag = PRS_dynastic_crisis_active
+		}
+		fire_only_once = yes
+		complete_effect = {
+			set_country_flag = PRS_rallied_the_provinces
+			build_railway = {
+				level = 1
+				fallback = yes
+				path = { 6375 6402 281 6332 }
+			}
+			5 = {
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					province = 6375
+					instant_build = yes
+				}
+			}
+		}
+	}
+}

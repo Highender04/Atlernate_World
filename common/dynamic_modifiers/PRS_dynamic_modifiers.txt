@@ -1,0 +1,7 @@
+PRS_royal_house_unrest = {
+	enable = { always = yes }
+
+	icon = GFX_idea_generic_political_advisor_europe_2
+
+	stability_factor = PRS_royal_house_unrest_stability
+}

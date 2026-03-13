@@ -1,0 +1,781 @@
+characters = {
+
+	PRS_august_wilhelm = {
+	name = "August Wilhelm of Prussia"
+	portraits = {
+		civilian = {
+			large = GFX_Portrait_Imperial_Prussia_August_Wilhelm_of_Prussia
+		}
+	}
+	country_leader = {
+		ideology = despotism
+		expire = "1965.1.1.1"
+		id = -1
+	}
+}
+
+	PRS_conservative_minister = {
+		name = PRS_conservative_minister
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_conservative_minister
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				silent_workhorse
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+	}
+
+	PRS_reactionary_aristocrat = {
+		name = PRS_reactionary_aristocrat
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_reactionary_aristocrat
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				prince_of_terror
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_2
+			}
+		}
+	}
+
+	PRS_junker_industrialist = {
+		name = PRS_junker_industrialist
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_junker_industrialist
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				war_industrialist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_3
+			}
+		}
+	}
+
+	PRS_heinrich_von_plessen = {
+		name = "Heinrich von Plessen"
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_heinrich_von_plessen
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				silent_workhorse
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+	}
+
+	PRS_friedrich_zu_dohna = {
+		name = "Friedrich zu Dohna"
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_friedrich_zu_dohna
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				captain_of_industry
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_3
+			}
+		}
+	}
+
+	PRS_hugo_von_puttkamer = {
+		name = "Hugo von Puttkamer"
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_hugo_von_puttkamer
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				smooth_talking_charmer
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_3
+			}
+		}
+	}
+
+	PRS_otto_von_der_goltz = {
+		name = "Otto von der Goltz"
+		advisor = {
+			slot = political_advisor
+			idea_token = PRS_otto_von_der_goltz
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				backroom_backstabber
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_2
+			}
+		}
+	}
+
+	PRS_kurt_von_below = {
+		name = "Kurt von Below"
+		advisor = {
+			slot = theorist
+			idea_token = PRS_kurt_von_below
+			ledger = army
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+	}
+
+	PRS_alfred_von_waldersee = {
+		name = "Alfred von Waldersee"
+		advisor = {
+			slot = theorist
+			idea_token = PRS_alfred_von_waldersee
+			ledger = navy
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				naval_theorist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_navy_europe_3
+			}
+		}
+	}
+
+	PRS_wolfgang_von_braun = {
+		name = "Wolfgang von Braun"
+		advisor = {
+			slot = theorist
+			idea_token = PRS_wolfgang_von_braun
+			ledger = air
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_air_europe_2
+			}
+		}
+	}
+
+	PRS_leopold_von_roeder = {
+		name = "Leopold von Roeder"
+		advisor = {
+			slot = army_chief
+			idea_token = PRS_leopold_von_roeder
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_1
+			}
+		}
+	}
+
+	PRS_georg_von_radowitz = {
+		name = "Georg von Radowitz"
+		advisor = {
+			slot = army_chief
+			idea_token = PRS_georg_von_radowitz
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_4
+			}
+		}
+	}
+
+	PRS_curt_von_winterfeldt = {
+		name = "Curt von Winterfeldt"
+		advisor = {
+			slot = army_chief
+			idea_token = PRS_curt_von_winterfeldt
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				army_chief_drill_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_3
+			}
+		}
+	}
+
+	PRS_felix_von_manteuffel = {
+		name = "Felix von Manteuffel"
+		advisor = {
+			slot = navy_chief
+			idea_token = PRS_felix_von_manteuffel
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_navy_europe_1
+			}
+		}
+	}
+
+	PRS_adalbert_von_reventlow = {
+		name = "Adalbert von Reventlow"
+		advisor = {
+			slot = navy_chief
+			idea_token = PRS_adalbert_von_reventlow
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_navy_europe_2
+			}
+		}
+	}
+
+	PRS_hubertus_von_der_marwitz = {
+		name = "Hubertus von der Marwitz"
+		advisor = {
+			slot = air_chief
+			idea_token = PRS_hubertus_von_der_marwitz
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_air_europe_3
+			}
+		}
+	}
+
+	PRS_joachim_von_stein = {
+		name = "Joachim von Stein"
+		advisor = {
+			slot = air_chief
+			idea_token = PRS_joachim_von_stein
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_air_europe_2
+			}
+		}
+	}
+
+	PRS_eberhard_von_arnsdorf = {
+		name = "Eberhard von Arnsdorf"
+		advisor = {
+			slot = high_command
+			idea_token = PRS_eberhard_von_arnsdorf
+			ledger = army
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				army_infantry_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+	}
+
+	PRS_gunther_von_bonin = {
+		name = "Gunther von Bonin"
+		advisor = {
+			slot = high_command
+			idea_token = PRS_gunther_von_bonin
+			ledger = army
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				army_artillery_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_4
+			}
+		}
+	}
+
+	PRS_werner_von_unruh = {
+		name = "Werner von Unruh"
+		advisor = {
+			slot = high_command
+			idea_token = PRS_werner_von_unruh
+			ledger = army
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				army_logistics_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_army_europe_3
+			}
+		}
+	}
+
+	PRS_ulrich_von_tirpitz = {
+		name = "Ulrich von Tirpitz"
+		advisor = {
+			slot = high_command
+			idea_token = PRS_ulrich_von_tirpitz
+			ledger = navy
+			allowed = {
+				original_tag = PRS
+			}
+			traits = {
+				navy_capital_ship_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_navy_europe_2
+			}
+		}
+	}
+
+	PRS_old_guard_general = {
+		name = PRS_old_guard_general
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_1
+				small = GFX_portrait_generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_guard_commander = {
+		name = PRS_guard_commander
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_2
+				small = GFX_portrait_generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { drillmaster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_naval_aristocrat = {
+		name = PRS_naval_aristocrat
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_navy_1
+				small = GFX_portrait_generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_friedrich_werner_von_arnim = {
+		name = "Friedrich Werner von Arnim"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_3
+				small = GFX_portrait_generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { PRS_methodical_planner infantry_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	PRS_karl_heinz_von_tettau = {
+		name = "Karl-Heinz von Tettau"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_4
+				small = GFX_portrait_generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { PRS_guard_tradition defensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_hans_georg_kleist = {
+		name = "Hans-Georg Kleist"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_5
+				small = GFX_portrait_generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { aggressive_assaulter infantry_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_wilhelm_dietrich = {
+		name = "Wilhelm Dietrich"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_1
+				small = GFX_portrait_generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { logistics_wizard organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	PRS_otto_von_bredow = {
+		name = "Otto von Bredow"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_2
+				small = GFX_portrait_generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_erich_von_rehnskiold = {
+		name = "Erich von Rehnskiold"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_3
+				small = GFX_portrait_generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer fortress_buster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_maximilian_hartung = {
+		name = "Maximilian Hartung"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_4
+				small = GFX_portrait_generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_expert thorough_planner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_ludwig_falkenhayn = {
+		name = "Ludwig Falkenhayn"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_5
+				small = GFX_portrait_generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { aggressive_assaulter organizer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	PRS_albrecht_von_ramin = {
+		name = "Albrecht von Ramin"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_1
+				small = GFX_portrait_generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { winter_specialist infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	PRS_bernhard_schulenburg = {
+		name = "Bernhard Schulenburg"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_2
+				small = GFX_portrait_generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { fast_planner organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	PRS_konrad_stolberg = {
+		name = "Konrad Stolberg"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_3
+				small = GFX_portrait_generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { adaptable commando }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	PRS_heinrich_vorbeck = {
+		name = "Heinrich Vorbeck"
+		portraits = {
+			army = {
+				large = GFX_portrait_generic_land_4
+				small = GFX_portrait_generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { ambusher defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+}
